@@ -1,0 +1,246 @@
+{
+    "reference_dataset": "dataset_v1.csv",
+    "current_dataset": "dataset_v2.csv",
+    "ks_alpha": 0.05,
+    "mean_shift_threshold": 0.3,
+    "drift_detected": true,
+    "affected_features": [
+        "monthly_charges",
+        "total_charges",
+        "support_tickets",
+        "credit_score"
+    ],
+    "drift_score": 1.214452250329064,
+    "severity": "high",
+    "recommended_action": "Review the affected features and compare recent data with the reference dataset before using the current model for new data.",
+    "features": [
+        {
+            "feature": "tenure_months",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.05125,
+                "p_value": 0.5961735521508009,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 28.882574999999996,
+                "current_mean": 30.64720833333333,
+                "drift_score": 0.09898046089602261,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.09898046089602261
+        },
+        {
+            "feature": "monthly_charges",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.40166666666666667,
+                "p_value": 5.683286868954882e-32,
+                "drift_detected": true
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 79.42085000000002,
+                "current_mean": 98.0911875,
+                "drift_score": 0.9780334412663322,
+                "threshold": 0.3,
+                "drift_detected": true
+            },
+            "drift_detected": true,
+            "drift_score": 0.9780334412663322
+        },
+        {
+            "feature": "total_charges",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.17208333333333334,
+                "p_value": 4.12085439658128e-06,
+                "drift_detected": true
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 2220.187575,
+                "current_mean": 2920.698229166667,
+                "drift_score": 0.43813854058924784,
+                "threshold": 0.3,
+                "drift_detected": true
+            },
+            "drift_detected": true,
+            "drift_score": 0.43813854058924784
+        },
+        {
+            "feature": "num_services",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.03916666666666667,
+                "p_value": 0.8773768728988444,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 3.55,
+                "current_mean": 3.564583333333333,
+                "drift_score": 0.008255788809200226,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.03916666666666667
+        },
+        {
+            "feature": "support_tickets",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.40291666666666665,
+                "p_value": 3.56768433318565e-32,
+                "drift_detected": true
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 1.4,
+                "current_mean": 2.91875,
+                "drift_score": 1.214452250329064,
+                "threshold": 0.3,
+                "drift_detected": true
+            },
+            "drift_detected": true,
+            "drift_score": 1.214452250329064
+        },
+        {
+            "feature": "avg_session_minutes",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.04958333333333333,
+                "p_value": 0.637537386039919,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 27.82535,
+                "current_mean": 27.619145833333338,
+                "drift_score": 0.022629716832304973,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.04958333333333333
+        },
+        {
+            "feature": "login_frequency",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.06041666666666667,
+                "p_value": 0.38730440584857617,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 12.142000000000001,
+                "current_mean": 11.817020833333334,
+                "drift_score": 0.0849536340677456,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.0849536340677456
+        },
+        {
+            "feature": "contract_length",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.00625,
+                "p_value": 1.0,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 9.6775,
+                "current_mean": 9.59375,
+                "drift_score": 0.009506154870395583,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.009506154870395583
+        },
+        {
+            "feature": "payment_delay_days",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.05625,
+                "p_value": 0.47698641715788714,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 3.23105,
+                "current_mean": 3.3918333333333335,
+                "drift_score": 0.0495412714056863,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.05625
+        },
+        {
+            "feature": "credit_score",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.18833333333333332,
+                "p_value": 3.083404797395073e-07,
+                "drift_detected": true
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 675.8525,
+                "current_mean": 653.5833333333334,
+                "drift_score": 0.40770333589203284,
+                "threshold": 0.3,
+                "drift_detected": true
+            },
+            "drift_detected": true,
+            "drift_score": 0.40770333589203284
+        },
+        {
+            "feature": "age",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.06416666666666666,
+                "p_value": 0.31611794509917035,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 42.0025,
+                "current_mean": 42.30625,
+                "drift_score": 0.026791627543180565,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.06416666666666666
+        },
+        {
+            "feature": "num_dependents",
+            "ks_test": {
+                "method": "KS Test",
+                "statistic": 0.03166666666666667,
+                "p_value": 0.9758031528307106,
+                "drift_detected": false
+            },
+            "mean_shift": {
+                "method": "Mean Shift",
+                "reference_mean": 2.015,
+                "current_mean": 1.96875,
+                "drift_score": 0.032870732261920756,
+                "threshold": 0.3,
+                "drift_detected": false
+            },
+            "drift_detected": false,
+            "drift_score": 0.032870732261920756
+        }
+    ]
+}
