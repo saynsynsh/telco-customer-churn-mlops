@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Data (large files)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/raw/dataset_v1.csv
+!data/raw/dataset_v2.csv
+!data/processed/.gitkeep
+
+# Model files
+models/*.joblib
+models/*.pkl
+
+# Secrets and credentials
+.env
+secrets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.pytest_cache/
+mlruns/
+experiments/logs/*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment files
+.env
+
+# MLflow local database and artifacts
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+mlartifacts/
+
+# Generated model
+models/*.joblib
+
+# Generated prediction logs
+experiments/logs/*.json

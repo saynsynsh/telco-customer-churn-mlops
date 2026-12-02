@@ -1,0 +1,33 @@
+# ML Project Configuration
+# TODO: Fill in the values below
+
+data:
+  raw_path: "data/raw/"
+  processed_path: "data/processed/"
+  target_column: "churn"
+  train_file: "dataset_v1.csv"
+  drift_file: "dataset_v2.csv"
+  test_size: 0.2
+  random_state: 42
+
+features:
+  scaling: "standard"
+  feature_selection_k: 10
+
+model:
+  type: "svm"
+  params:
+    C: 1.0
+    kernel: "rbf"
+    probability: true
+    class_weight: "balanced"
+    random_state: 42
+
+experiments:
+  mlflow_tracking_uri: "sqlite:///mlflow.db"
+  experiment_name: "telco_customer_churn"
+
+monitoring:
+  drift_threshold: 0.3
+  ks_alpha: 0.05
+  log_path: "experiments/logs/"

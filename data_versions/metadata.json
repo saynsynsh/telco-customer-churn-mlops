@@ -1,0 +1,18 @@
+{
+    "versions": [
+        {
+            "version_id": "v1",
+            "hash": "e00e2756afe7713711980c72e80d4a5fc56a8ce586df719acf3db3b22c7557fb",
+            "description": "Reference dataset used to train and evaluate the model.",
+            "n_rows": 400,
+            "created_at": "2026-12-02T18:40:26.724079+00:00"
+        },
+        {
+            "version_id": "v2",
+            "hash": "6492798267e50548dcf35ebd89d9e9b3fa57c2f375b8f962ce2e3eb5c7c7571d",
+            "description": "Second dataset used to check feature drift against v1.",
+            "n_rows": 480,
+            "created_at": "2026-12-02T18:40:26.724610+00:00"
+        }
+    ]
+}
